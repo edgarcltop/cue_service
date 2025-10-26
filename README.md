@@ -10,7 +10,7 @@
 
 ## 📘 Research Manual
 
-This repository contains the full research artifacts for my Master's dissertation project — including source code, abstracts, experimental data, and supporting documentation.  
+This repository contains the full research artifacts  project — including source code, experimental data, and supporting documentation.  
 It is designed to be open and accessible for researchers, developers, and anyone interested in extending or replicating the work.
 
 ---
@@ -26,8 +26,6 @@ cue_service/
 ├── segmentation_info/         # Data and configuration for segmentation processes
 ├── src/                       # Main source code of the project
 ├── Abstract.pdf               # Dissertation abstract
-├── Dissertation-Unsigned.pdf  # Full dissertation (unsigned version)
-├── Wits-Innovation-Day-26-Nov-2024-Poster.pdf  # Innovation Day presentation poster
 └── Aug-2024-py312.yml         # Environment configuration (Python 3.12)
 ```
 
@@ -81,25 +79,3 @@ conda activate cue_service
 | `Talks/` | Slides and materials from talks |
 | `segmentation_info/` | Supplementary research data |
 
----
-
-## 👨‍💻 About Me
-
-Highly experienced developer with over **10 years of professional experience** in software development.  
-I enjoy coding across various domains and leveraging technology to create meaningful impact.  
-I’m passionate about research, open-source contributions, and building systems that add value across industries.
-
----
-
-## 🧾 License
-
-This project is open-sourced for academic and research purposes.  
-Please refer to the license file (if included) for usage permissions.
-
----
-
-<div align="center">
-
-**⭐ If you find this work helpful, consider starring the repository to support open research!**
-
-</div>
